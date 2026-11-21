@@ -19,3 +19,5 @@ class Figure:
             return 4
         elif self.figure_type == "трикутник":
             return 3
+        else:
+            raise ValueError("Невідомий тип фігури")
