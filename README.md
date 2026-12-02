@@ -14,6 +14,8 @@
 [![Manual workflow](https://github.com/MariaPetrashchuk/pytest_lab/actions/workflows/manual.yml/badge.svg)](https://github.com/MariaPetrashchuk/pytest_lab/actions/workflows/manual.yml)
 
 [![Python application](https://github.com/MariaPetrashchuk/pytest_lab/actions/workflows/python-app.yml/badge.svg)](https://github.com/MariaPetrashchuk/pytest_lab/actions/workflows/python-app.yml)
+
+[![codecov](https://codecov.io/github/MariaPetrashchuk/pytest_lab/graph/badge.svg?token=W4GRSA9LP6)](https://codecov.io/github/MariaPetrashchuk/pytest_lab)
 ### 1. Встановлення бібліотеки pytest
 
 Для виконання лабораторної роботи було використано віртуальне середовище Python.
