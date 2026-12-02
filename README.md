@@ -11,7 +11,9 @@
 ![alt text](https://github.com/BobasB/it_college/raw/main/reports/pictures/logo-lit.jpg "ІТ Коледж")
     
 ## Виконання роботи
+[![Manual workflow](https://github.com/MariaPetrashchuk/pytest_lab/actions/workflows/manual.yml/badge.svg)](https://github.com/MariaPetrashchuk/pytest_lab/actions/workflows/manual.yml)
 
+[![Python application](https://github.com/MariaPetrashchuk/pytest_lab/actions/workflows/python-app.yml/badge.svg)](https://github.com/MariaPetrashchuk/pytest_lab/actions/workflows/python-app.yml)
 ### 1. Встановлення бібліотеки pytest
 
 Для виконання лабораторної роботи було використано віртуальне середовище Python.
